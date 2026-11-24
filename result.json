@@ -1,14 +1,19 @@
 {
  "key": "HTMLツール",
  "label": "HTMLツールの週1テスト（GitHub）",
- "updated": 1794880335043,
+ "updated": 1795492709457,
  "interval": 4000,
  "error": "",
- "total": 22,
+ "total": 23,
  "failed": 0,
  "checks": [
   {
    "name": "andpad-mitsumori-tool",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "estimate-spec-tool",
    "ok": true,
    "detail": ""
   },
@@ -122,6 +127,13 @@
   {
    "name": "andpad-mitsumori-tool",
    "url": "https://kitazume3432.github.io/andpad-mitsumori-tool/",
+   "ok": true,
+   "problems": [],
+   "warnings": []
+  },
+  {
+   "name": "estimate-spec-tool",
+   "url": "https://kitazume3432.github.io/estimate-spec-tool/",
    "ok": true,
    "problems": [],
    "warnings": []
