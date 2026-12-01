@@ -1,14 +1,19 @@
 {
  "key": "HTMLツール",
  "label": "HTMLツールの週1テスト（GitHub）",
- "updated": 1795492709457,
+ "updated": 1796113957968,
  "interval": 4000,
  "error": "",
- "total": 23,
+ "total": 24,
  "failed": 0,
  "checks": [
   {
    "name": "andpad-mitsumori-tool",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "annaizu-tool",
    "ok": true,
    "detail": ""
   },
@@ -127,6 +132,13 @@
   {
    "name": "andpad-mitsumori-tool",
    "url": "https://kitazume3432.github.io/andpad-mitsumori-tool/",
+   "ok": true,
+   "problems": [],
+   "warnings": []
+  },
+  {
+   "name": "annaizu-tool",
+   "url": "https://kitazume3432.github.io/annaizu-tool/",
    "ok": true,
    "problems": [],
    "warnings": []
