@@ -1,10 +1,10 @@
 {
  "key": "HTMLツール",
  "label": "HTMLツールの週1テスト（GitHub）",
- "updated": 1796113957968,
+ "updated": 1796709972462,
  "interval": 4000,
  "error": "",
- "total": 24,
+ "total": 23,
  "failed": 0,
  "checks": [
   {
@@ -28,7 +28,7 @@
    "detail": ""
   },
   {
-   "name": "genba-shinchoku",
+   "name": "gidai-box/gidai-box.html",
    "ok": true,
    "detail": ""
   },
@@ -44,11 +44,6 @@
   },
   {
    "name": "koji-kanri-hokokusho",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "kotei-kanri-tool",
    "ok": true,
    "detail": ""
   },
@@ -158,13 +153,11 @@
    "warnings": []
   },
   {
-   "name": "genba-shinchoku",
-   "url": "https://kitazume3432.github.io/genba-shinchoku/",
+   "name": "gidai-box/gidai-box.html",
+   "url": "https://kitazume3432.github.io/gidai-box/gidai-box.html",
    "ok": true,
    "problems": [],
-   "warnings": [
-    "読み込めない部品：https://cdnjs.cloudflare.com/ajax/libs/tabler-icons/3.1.0/iconfont/tabler-icons.min.css"
-   ]
+   "warnings": []
   },
   {
    "name": "kansan-tool",
@@ -183,13 +176,6 @@
   {
    "name": "koji-kanri-hokokusho",
    "url": "https://kitazume3432.github.io/koji-kanri-hokokusho/",
-   "ok": true,
-   "problems": [],
-   "warnings": []
-  },
-  {
-   "name": "kotei-kanri-tool",
-   "url": "https://kitazume3432.github.io/kotei-kanri-tool/",
    "ok": true,
    "problems": [],
    "warnings": []
